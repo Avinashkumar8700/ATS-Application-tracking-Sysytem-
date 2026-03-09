@@ -1,0 +1,74 @@
+# ATS Project Task Checklist
+
+## Planning
+- [x] Explore project directory
+- [/] Write implementation plan
+- [ ] Get user approval
+
+## Database (SQL Server)
+- [ ] Create SQL script with all 25+ tables
+- [ ] Stored procedures for CRUD operations
+
+## Project Structure
+- [ ] Create ASP.NET WebForms solution structure
+- [ ] Create Web.config with DB connection
+- [ ] Create shared Master page (Site.master)
+- [ ] Create App_Code folder with helper classes
+
+## Authentication & Layout
+- [ ] Login.aspx page
+- [ ] Dashboard.aspx (role-based)
+- [ ] Navigation/sidebar by role
+
+## Module 1: Job Requirement Request
+- [ ] JobRequirement.aspx (form + DataTable)
+- [ ] JobRequirement.aspx.cs (C# codebehind)
+- [ ] AJAX handler for form submit
+- [ ] HR Manager approval page
+
+## Module 2: Requirement Allocation
+- [ ] RequirementAllocation.aspx
+- [ ] RequirementAllocation.aspx.cs
+- [ ] AJAX-based allocation save
+
+## Module 3: Candidate Source
+- [ ] CandidateSource.aspx
+- [ ] CandidateSource.aspx.cs
+- [ ] Resume upload + OCR parsing (simulate)
+- [ ] Candidate DataTable
+
+## Module 4: Interview Scheduling
+- [ ] InterviewSchedule.aspx
+- [ ] InterviewSchedule.aspx.cs
+- [ ] Multi-round scheduling
+- [ ] Status update (Pass/Fail/Hold)
+
+## Module 5: Pre-Offer Letter
+- [ ] PreOffer.aspx
+- [ ] PreOffer.aspx.cs
+
+## Module 6: Document Upload
+- [ ] DocumentUpload.aspx
+- [ ] DocumentUpload.aspx.cs
+
+## Module 7: Final Offer Letter
+- [ ] OfferLetter.aspx
+- [ ] OfferLetter.aspx.cs
+- [ ] PDF generation / print layout
+
+## Admin Pages
+- [ ] ManageUsers.aspx
+- [ ] ManageDepartments.aspx
+
+## Shared Assets
+- [ ] Custom CSS (style.css)
+- [ ] Custom JS (app.js + page-specific)
+- [ ] DataTables integration
+- [ ] AJAX handlers (Generic HTTP Handler .ashx)
+
+## Verification
+- [ ] Browser test: Login flow
+- [ ] Browser test: Job requirement submission
+- [ ] Browser test: Allocation & candidate adding
+- [ ] Browser test: Interview scheduling
+- [ ] Browser test: Offer letter generation
